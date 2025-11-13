@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="font/Pretendard-1.3.9/web/static/pretendard.css">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/xeicon/2/xeicon.min.css">
+
+    <script src="js/jquery-1.11.2.min.js"></script>
+    <script src="js/index.js"></script>
+</head>
+
+<body>
+    <!-- 헤더 -->
+    <header id="header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="index.html"><img src="img/logo-black.png" alt="header-logo"></a>
+            </div>
+
+            <nav class="pc-menu">
+                <div class="pc-menu-container">
+                    <ul>
+                        <li data-menu="about">
+                            <a href="#">회사 소개</a>
+
+                            <div class="pc-sub">
+                                <a href="#">회사 소개</a>
+                                <a href="#">기업 미션 &amp; 비전</a>
+                                <a href="#">기업 연혁</a>
+                                <a href="#">ESG 경영</a>
+                                <a href="#">해외 진출 현황</a>
+                            </div>
+                        </li>
+
+                        <li data-menu="invest">
+                            <a href="#">투자 정보</a>
+                            
+                            <div class="pc-sub">
+                                <a href="#">투자</a>
+                                <a href="#">공고</a>
+                                <a href="#">공시 정보</a>
+                            </div>
+                        </li>
+
+                        <li data-menu="media">
+                            <a href="#">미디어 &amp; 홍보</a>
+
+                            <div class="pc-sub">
+                                <a href="#">브랜드 필름</a>
+                                <a href="#">뉴스</a>
+                            </div>
+                        </li>
+
+                        <li data-menu="brand">
+                            <a href="#">브랜드</a>
+
+                            <div class="pc-sub pc-sub-wide">
+                                <a href="#">브랜드 전체보기</a>
+                                <a href="#">미샤</a>
+                                <a href="#">어퓨</a>
+                                <a href="#">초공진</a>
+                                <a href="#">스틸라</a>
+                                <a href="#">셀라피</a>
+                                <a href="#">라포티셀</a>
+                                <a href="#">미팩토리</a>
+                                <a href="#">머지</a>
+                                <a href="#">어니시</a>
+                                <a href="#">바디홀릭</a>
+                                <a href="#">생활도감</a>
+                            </div>
+                        </li>
+
+                        <li data-menu="recruit">
+                            <a href="#">채용 정보</a>
+
+                            <div class="pc-sub">
+                                <a href="#">인재 채용</a>
+                                <a href="#">인재상</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="header-right">
+                <img src="img/menu-icon.svg" alt="hamberger-menu" class="menuBtn">
+            </div>
+        </div>    
+    </header>
+
+    <!-- 메뉴 -->
+    <nav class="menu">
+        <div class="menu-container">
+            <div class="menu-header">
+                <div class="language">
+                    <button id="kr" class="active">KR</button>
+                    <button id="en">EN</button>
+                    <button id="CH">CH</button>
+                </div>
+
+                <button class="closeBtn"><i class="xi-close"></i></button>
+            </div>
+
+            <ul class="menu-list">
+                <li class="menu-item">
+                    <div class="main-wrapper">
+                        <a href="#" class="main-menu">회사 소개</a>
+                        <i class="xi-angle-down"></i>
+                    </div>
+
+                    <ul class="sub-menu">
+                        <li><a href="#">회사 소개</a></li>
+                        <li><a href="#">기업 미션 &amp; 비전</a></li>
+                        <li><a href="#">기업 연혁</a></li>
+                        <li><a href="#">ESG 경영</a></li>
+                        <li><a href="#">해외 진출 현황</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <div class="main-wrapper">
+                        <a href="#" class="main-menu">투자 정보</a>
+                        <i class="xi-angle-down"></i>
+                    </div>
+
+                    <ul class="sub-menu">
+                        <li><a href="#">투자</a></li>
+                        <li><a href="#">공고</a></li>
+                        <li><a href="#">공시 정보</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <div class="main-wrapper">
+                        <a href="#" class="main-menu">미디어 &amp; 홍보</a>
+                        <i class="xi-angle-down"></i>
+                    </div>
+
+                    <ul class="sub-menu">
+                        <li><a href="#">브랜드 필름</a></li>
+                        <li><a href="#">뉴스</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <div class="main-wrapper">
+                        <a href="#" class="main-menu">브랜드</a>
+                        <i class="xi-angle-down active"></i>
+                    </div>
+
+                    <ul class="sub-menu">
+                        <li><a href="#">브랜드 전체보기</a></li>
+                        <li><a href="#">미샤</a></li>
+                        <li><a href="#">어퓨</a></li>
+                        <li><a href="#">초공진</a></li>
+                        <li><a href="#">스틸라</a></li>
+                        <li><a href="#">셀라피</a></li>
+                        <li><a href="#">라포티셀</a></li>
+                        <li><a href="#">미팩토리</a></li>
+                        <li><a href="#">머지</a></li>
+                        <li><a href="#">어니시</a></li>
+                        <li><a href="#">바디홀릭</a></li>
+                        <li><a href="#">생활도감</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <div class="main-wrapper">
+                        <a href="#" class="main-menu">채용 정보</a>
+                        <i class="xi-angle-down"></i>
+                    </div>
+
+                    <ul class="sub-menu">
+                        <li><a href="#">인재 채용</a></li>
+                        <li><a href="#">인재상</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="cyber">
+            <a href="#">사이버 감사실</a>
+        </div>
+    </nav>
+    
+
+    <!-- 메뉴 모달 -->
+    <div class="menu-modal">
+    </div>
+
+
+    <!-- 메인 배너 -->
+    <div class="main-img">
+        <img src="img/main_back01.png" alt="main-visual" class="main-visual">
+
+        <p class="main-overlay-txt">
+            <span class="t1">DARE</span> <br>
+            <span class="t2">TO</span> <br>
+            <span class="t3">CHALLENGE</span>
+
+            <span class="t4">변화와 혁신을 주도하는 기업</span>
+        </p>
+    </div>
+
+
+    <!-- 브랜드 -->
+    <div class="brand-section">
+        <div class="brand-title">
+            <h2>BRANDS</h2>
+        </div>
+
+        <a href="#" class="title-link">브랜드 전체보기</a>
+
+        <div class="brand-slider">
+            <div class="brand-container">
+                <div class="brand-slide">
+                    <div class="brand-images">
+                        <a href="#">
+                            <div class="brand-img-wrapper">
+                                <img src="img/missha_img01.png" alt="brand-img01" class="brand-img">
+                            </div>
+
+                            <div class="brand-logo-wrapper">
+                                <img src="img/missha_logo.png" alt="brand-logo01" class="brand-logo">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="brand-info">
+                        <a href="#">
+                            <h3>MISSHA</h3>
+                            <p>미샤</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="brand-slide">
+                    <div class="brand-images">
+                        <a href="#">
+                            <div class="brand-img-wrapper">
+                                <img src="img/apieu_img01.png" alt="brand-img02" class="brand-img">
+                            </div>
+
+                            <div class="brand-logo-wrapper">
+                                <img src="img/apieu_logo.png" alt="brand-logo02" class="brand-logo">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="brand-info">
+                        <a href="#">
+                            <h3>A'PIEU</h3>
+                            <p>어퓨</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="brand-slide">
+                    <div class="brand-images">
+                        <a href="#">
+                            <div class="brand-img-wrapper">
+                                <img src="img/cellapy_img03.jpg" alt="brand-img03" class="brand-img">
+                            </div>
+
+                            <div class="brand-logo-wrapper">
+                                <img src="img/cellapy_logo.png" alt="brand-logo03" class="brand-logo">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="brand-info">
+                        <a href="#">
+                            <h3>CELLAPY</h3>
+                            <p>셀라피</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="brand-slide">
+                    <div class="brand-images">
+                        <a href="#">
+                            <div class="brand-img-wrapper">
+                                <img src="img/chogongjin_img03.jpg" alt="brand-img04" class="brand-img">
+                            </div>
+
+                            <div class="brand-logo-wrapper">
+                                <img src="img/chogongjin_logo.png" alt="brand-logo04" class="brand-logo">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="brand-info">
+                        <a href="#">
+                            <h3>CHO GONG JIN</h3>
+                            <p>초공진</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide-controls">
+                <i class="xi-angle-left-thin"></i>
+                <i class="xi-pause"></i>
+                <i class="xi-angle-right-thin"></i>
+            </div>
+
+            <!-- 인디케이터 -->
+            <div class="brand-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+                <span class="indicator" data-slide="2"></span>
+                <span class="indicator" data-slide="3"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 뉴스 -->
+    <div class="news-section">
+        <div class="news-title">
+            <h2>NEWS</h2>
+        </div>
+        <a href="#" class="title-link">뉴스 전체보기</a>
+
+        <div class="news-wrapper">
+            <div class="news-list">
+                <a href="#">
+                    <img src="img/news_01.jpg" alt="news-img01" class="pc-news">
+                    <p class="news-date"><strong>2025.09.10</strong></p>
+                    <p class="news-text">에이블씨엔씨 어퓨, 가성비라인 '어퓨 더퓨어'로 글로벌 공략 본격화</p>
+                </a>
+            </div>
+
+            <div class="news-list">
+                <a href="#">
+                    <img src="img/news_02.jpg" alt="news-img02" class="pc-news">
+                    <p class="news-date"><strong>2025.09.08</strong></p>
+                    <p class="news-text">에이블씨엔씨 미샤, 신제품 '비타비 플러스 PDRN플럼핑 앰플' 무신사 출시</p>
+                </a>
+            </div>
+
+            <div class="news-list">
+                <a href="#">
+                    <img src="img/news_03.jpg" alt="news-img03" class="pc-news">
+                    <p class="news-date"><strong>2025.09.04</strong></p>
+                    <p class="news-text">에이블씨엔씨 자회사 브랜드 머지, 이마트 전용 스킨케어 '알:피디알엔(R:PDRN)' 출시</p>
+                </a>
+            </div>
+        </div>    
+    </div>
+
+
+    <!-- ESG 경영 -->
+    <div class="esg-section">
+        <div class="esg-text01">
+            <h4>
+                환경 보호 (<span class="upper">E</span>nvironment) <br>
+                사회 공헌 (<span class="upper">S</span>ocial) <br>
+                지배구조개선 (<span class="upper">G</span>overnance) <br>
+            </h4>
+        </div>
+
+        <div class="esg-text02">
+            <h4>
+                2024년 한국기업지배구조원(KCSG)이 발표한 ESG 평가에서 <br>
+                에이블씨엔씨는 통합 B+등급을 획득했습니다.
+            </h4>
+        </div>
+
+        <div class="esg-text03">
+            <p>(환경보호 B, 사회공헌 B+, 지배구조개선 B+)</p>
+        </div>
+
+        <div class="esg-btn">
+            <button class="esgBtn1">ESG 보고서 다운로드</button>
+            <button class="esgBtn2">ESG 관련 자료</button>
+        </div>
+
+
+        <div class="esg-pc">
+            <div class="esg-enviroment esg-item">
+                <img src="img/environment.jpg" alt="esg-img01" class="esg-img esg-img01">
+
+                <div class="overlay-txt">
+                    <p class="environment esg">환경 보호 <br> Environment</p>
+                    <p class="caption">
+                        에이블씨엔씨는 지구환경 보전이
+                        인류 최상의 과제임을 인식하고
+                        환경 기본 방침을 수립하여
+                        지속적인 환경보전 활동을 추진하겠습니다
+                    </p>
+
+                    <a href="#">자세히 보기</a>
+                </div>    
+            </div>
+
+            <div class="esg-social esg-item">
+                <img src="img/social.jpg" alt="esg-img02" class="esg-img esg-img02">
+
+                <div class="overlay-txt">
+                    <p class="social esg">사회 <br> Social</p>
+                    <p class="caption">
+                        삶을 아름답게 변화시키고
+                        우리 사회의 구성원으로서
+                        지속 가능한 발전에 기여하겠습니다
+                    </p>
+
+                    <a href="#">자세히 보기</a>
+                </div>    
+            </div>
+
+            <div class="esg-governance esg-item">
+                <img src="img/governance.jpg" alt="esg-img03" class="esg-img esg-img03">
+                
+                <div class="overlay-txt">
+                    <p class="governance esg">지배구조개선 <br> Governance</p>
+                    <p class="caption">
+                        에이블씨엔씨는 본질을 혁신하고
+                        새로운 스타일의 기준을 제시하며
+                        개인 모두의 삶을 아름답게 변화시키겠습니다
+                    </p>
+
+                    <a href="#">자세히 보기</a>
+                </div>    
+            </div>
+        </div>
+    </div>
+
+    <!-- 채용 -->
+    <div class="recruit-section">
+        <div class="recruit-title">
+            <h2>RECRUIT</h2>
+        </div>        <div class="recruit-wrapper">
+            <div class="recruit-item">
+                <div class="recruit-img">
+                    <img src="img/challenge.jpg" alt="Challenge">
+                </div>
+
+                <div class="recruit-txt">
+                    <h3>CHALLENGE</h3>
+                    <p>끊임없이 노력하고 도전하며 포기하지 않습니다</p>
+                    <a href="#" class="recruit-link">
+                        자세히 보기 <i class="xi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="recruit-item">
+                <div class="recruit-img">
+                    <img src="img/cooperation.png" alt="Cooperation">
+                </div>
+
+                <div class="recruit-txt">
+                    <h3>COOPERATION</h3>
+                    <p>함께할 때 더 좋은 결과를 낼 수 있습니다</p>
+                    <a href="#" class="recruit-link">
+                        자세히 보기 <i class="xi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="recruit-item">
+                <div class="recruit-img">
+                    <img src="img/communication.png" alt="Communication">
+                </div>
+
+                <div class="recruit-txt">
+                    <h3>COMMUNICATION</h3>
+                    <p>자유롭게 수평적으로 생각을 공유하고 소통합니다</p>
+                    <a href="#" class="recruit-link">
+                        자세히 보기 <i class="xi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- 푸터 -->
+    <footer id="footer">
+        <div class="footer-category">
+            <ul>
+                <div class="footer-section1">
+                    <li><a href="#">위치 안내</a></li>
+                    <li><a href="#">전화 02-2199-0123</a></li>
+                </div>
+                
+                <div class="footer-section1">
+                    <li><a href="#">사이트맵</a></li>
+                    <li><a href="#">브랜드 사이트</a></li>
+                </div>
+
+                <div class="footer-section1">
+                    <li><a href="#">영상정보처리기기운영·관리방침</a></li>
+                    <li><a href="#" class="highlight">개인정보처리방침</a></li>
+                </div>    
+            </ul>
+        </div>
+
+        <div class="footer-down">
+            <p>(주)에이블씨엔씨</p>
+            <address>서울특별시 중구 남대문로 78, 7층(명동1가, 타임워크명동빌딩)</address>
+            <p><small>Copytight&copy; Able C&amp;C. All rights reserved.</small></p>
+        </div>
+    </footer>
+
+
+    <!-- top 버튼 -->
+    <div class="topBtn">
+        <button><i class="xi-angle-up"></i><br>TOP</button>
+    </div>
+</body>
+
+</html>
